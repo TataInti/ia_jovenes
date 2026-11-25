@@ -19,9 +19,21 @@ Comprender cómo funciona la inteligencia artificial actual y aprender a utiliza
 | 4 | La utilizo para crear | 
 | 5 | Le enseño procedimientos | 
 | 6 | La conecto con herramientas |
-| 7 | Diseño agentes y flujos | 
-| 8 | Construyo una solución | 
-| 9 | La presento y evalúo | 
+| 7 | Planifico un proyecto: números, pasos y cronograma |
+| 8 | Levanto el proyecto: sitio web y comunicación |
+| 9 | Presento y evalúo el proyecto | 
+
+## Proyecto final
+
+Las clases 7, 8 y 9 forman un ciclo preparatorio del proyecto final. Cada equipo trabaja en una idea propia y cada clase le agrega una capa:
+
+| Clase | Qué se construye | Insumo que deja |
+|---|---|---|
+| **7 · Planificamos un proyecto** | Objetivo, alcance, inversión, retorno, pasos y diagrama de Gantt | Ficha de proyecto |
+| **8 · Levanto el proyecto** | Sitio web y nociones de comunicación y marketing para el público definido en la ficha | Sitio o landing y mensaje |
+| **9 · Presento y evalúo** | Exposición del proyecto, defensa de supuestos y evaluación entre pares | Presentación y evaluación |
+
+El criterio de trabajo del ciclo es el mismo de todo el curso: la IA aporta borradores, cálculos y opciones; las personas verifican los números, deciden el alcance y responden por el resultado.
 
 ## Metodología
 
@@ -32,13 +44,12 @@ La IA se aborda como una herramienta de trabajo: sus resultados requieren revisi
 ## Materiales del curso
 
 - [Presentación general](presentacion.html)
-- [Taller de ingeniería de prompts](Taller%20Prompting%20-%20Clase%202.ipynb)
-- [Guía de trabajo · Clase 3: Proyectos de ChatGPT](lineamientos/guia-clase-3-proyectos-chatgpt.md)
-- [Clase 4 · Crear con ChatGPT: skills, imágenes y conectores](Clase%204%20-%20Taller%20Crear%20con%20Skills%20y%20conectores.md)
+- [Clase 2 · Taller de ingeniería de prompts](Clase%202%20-%20Taller%20Prompting.ipynb) (cuaderno para ejecutar con OpenRouter)
+- [Clase 3 · Aprender con Proyectos de ChatGPT](Clase%203%20-%20Taller%20Aprendizaje.md)
 - [Clase 4 alternativa · Presentá un servicio que podrías ofrecer](Clase%204%20-%20Alternativa%20Presenta%20un%20servicio.md)
-- [Cuaderno para Colab · Presentá un servicio](Clase%204%20alternativa%20-%20Presenta%20un%20servicio.ipynb)
 - [Clase 5 · Diseñamos un festival con datos](Clase%205%20-%20Diseñamos%20un%20festival%20con%20datos.md)
+- [Clase 5 · Diapositivas](PPT%20clase%205%20-%20Diseñando_Decisiones.pdf)
 - [Clase 6 · IA en el trabajo](Clase%206%20-%20IA%20en%20el%20trabajo.md)
-- [Material de apoyo · Transcripción ficticia de reunión](Material%20de%20apoyo%20-%20Transcripción%20reunión%20cultural.txt)
+- [Clase 7 · Planificamos un proyecto: números, pasos y cronograma](Clase%207%20-%20Planificamos%20un%20proyecto.md)
 
 Los materiales de cada clase se incorporarán a esta página a medida que estén disponibles.
