@@ -51,5 +51,6 @@ La IA se aborda como una herramienta de trabajo: sus resultados requieren revisi
 - [Clase 5 · Diapositivas](PPT%20clase%205%20-%20Diseñando_Decisiones.pdf)
 - [Clase 6 · IA en el trabajo](Clase%206%20-%20IA%20en%20el%20trabajo.md)
 - [Clase 7 · Planificamos un proyecto: números, pasos y cronograma](Clase%207%20-%20Planificamos%20un%20proyecto.md)
+- [Clase 8 · Creamos el sitio web del proyecto](Clase%208%20-%20Creamos%20el%20sitio%20web%20del%20proyecto.md)
 
 Los materiales de cada clase se incorporarán a esta página a medida que estén disponibles.

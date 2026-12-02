@@ -85,7 +85,7 @@ No los mezclen: es el error más común.
 
 Con estas cuatro cuentas se puede discutir casi cualquier proyecto que venda algo:
 
-1. **Ganancia por unidad** = precio de venta − costo variable.  
+1. **Ganancia por unidad** = precio de venta − costo.  
    Es lo que te queda de cada arreglo o producto después de pagar lo que cuesta entregarlo.
 2. **Punto de equilibrio** = costos fijos del mes ÷ ganancia por unidad.  
    Es la cantidad mínima por mes para no perder plata. **Siempre se redondea para arriba**: 18,75 arreglos significan 19.
